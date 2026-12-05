@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Isotipo EcoPunto">
+  <rect width="64" height="64" rx="16" fill="#171a18"/>
+  <!-- Pin geométrico tricolor (Resolución 2184: Blanco, Verde Pino, Grafito) -->
+  <path d="M32 7C20.4 7 11 16.2 11 27.6c0 12.6 15.7 25.4 19.7 28.5a2.1 2.1 0 0 0 2.6 0C37.3 53 53 40.2 53 27.6 53 16.2 43.6 7 32 7z" fill="#212523" stroke="#cde0d4" stroke-width="1.8"/>
+  <path d="M17.2 27.5A14.8 14.8 0 0 1 31.5 12.7" fill="none" stroke="#fafaf8" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M36 13.3A14.8 14.8 0 0 1 44.5 35.4" fill="none" stroke="#2d6a4f" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M40.8 39.2A14.8 14.8 0 0 1 18.6 32.5" fill="none" stroke="#cde0d4" stroke-width="4.6" stroke-linecap="round" opacity="0.28"/>
+  <path d="M40.8 39.2A14.8 14.8 0 0 1 18.6 32.5" fill="none" stroke="#101211" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- Núcleo: Hoja botánica EcoPunto -->
+  <path d="M32 18.5c-5.2 4.3-7.4 8-7.4 11.7a7.4 7.4 0 0 0 14.8 0c0-3.7-2.2-7.4-7.4-11.7z" fill="#cde0d4"/>
+  <path d="M32 36.8V26.2M32 30.8l-3.4-2.8M32 33.6l3.4-3.2" stroke="#171a18" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

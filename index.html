@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoPunto · Aguachica | Guía interactiva de separación de residuos</title>
+  <meta name="description" content="Plataforma educativa de separación en la fuente y clasificación de residuos bajo la Resolución 2184 de 2019 en Aguachica, Cesar.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -45%">
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <!-- Navbar Bootstrap Sticky + Offcanvas móvil -->
+  <nav id="mainNav" class="navbar navbar-expand-lg nav-eco sticky-top" aria-label="Navegación principal">
+    <div class="container-xl px-3">
+      <a class="navbar-brand brand-eco" href="#inicio" id="brandLogoLink">
+        <span class="brand-mark" aria-hidden="true">
+          <svg id="navLogoMark" width="38" height="38" viewBox="0 0 64 64">
+            <rect width="64" height="64" rx="16" fill="#171a18"/>
+            <path d="M32 7C20.4 7 11 16.2 11 27.6c0 12.6 15.7 25.4 19.7 28.5a2.1 2.1 0 0 0 2.6 0C37.3 53 53 40.2 53 27.6 53 16.2 43.6 7 32 7z" fill="#212523" stroke="#cde0d4" stroke-width="1.8"/>
+            <path d="M17.2 27.5A14.8 14.8 0 0 1 31.5 12.7" fill="none" stroke="#fafaf8" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M36 13.3A14.8 14.8 0 0 1 44.5 35.4" fill="none" stroke="#2d6a4f" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M40.8 39.2A14.8 14.8 0 0 1 18.6 32.5" fill="none" stroke="#101211" stroke-width="3.4" stroke-linecap="round"/>
+            <path class="logo-leaf" d="M32 18.5c-5.2 4.3-7.4 8-7.4 11.7a7.4 7.4 0 0 0 14.8 0c0-3.7-2.2-7.4-7.4-11.7z" fill="#cde0d4"/>
+            <path d="M32 36.8V26.2M32 30.8l-3.4-2.8M32 33.6l3.4-3.2" stroke="#171a18" stroke-width="2" stroke-linecap="round" fill="none"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-title">Eco<span>Punto</span></span>
+          <span class="brand-sub">AGUACHICA</span>
+        </span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button id="themeToggle" class="btn btn-icon-eco" type="button" aria-label="Cambiar entre tema claro y oscuro" aria-pressed="false" title="Cambiar tema">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <a class="btn btn-mint btn-sm d-none d-md-inline-flex align-items-center" href="#buscador">Buscador</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileDrawer" aria-controls="mobileDrawer" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="desktopNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#porque">¿Por qué?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#separar">Separar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#colores">Colores</a></li>
+          <li class="nav-item"><a class="nav-link" href="#multimedia">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#buscador">Buscador</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reto">Reto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#consejos">Consejos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyecto">Proyecto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bootstrap Offcanvas para navegación móvil -->
+  <div class="offcanvas offcanvas-end offcanvas-eco" tabindex="-1" id="mobileDrawer" aria-labelledby="mobileDrawerLabel">
+    <div class="offcanvas-header">
+      <div class="d-flex align-items-center gap-2" id="mobileDrawerLabel">
+        <img class="drawer-logo-light" src="assets/img/logo-ecopunto-dark.svg" alt="Logo EcoPunto Aguachica" width="176" height="41">
+        <img class="drawer-logo-dark" src="assets/img/logo-ecopunto.svg" alt="Logo EcoPunto Aguachica" width="176" height="41">
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link drawer-link" href="#porque">¿Por qué separar?</a></li>
+        <li class="nav-item"><a class="nav-link drawer-link" href="#separar">Separar en la fuente</a></li>
+        <li class="nav-item"><a class="nav-link drawer-link" href="#colores">Código de colores</a></li>
+        <li class="nav-item"><a class="nav-link drawer-link" href="#multimedia">Videos y galería visual</a></li>
+        <li class="nav-item"><a class="nav-link drawer-link" href="#buscador">Buscador de residuos</a></li>
+        <li class="nav-item"><a class="nav-link drawer-link" href="#reto">Reto EcoPunto</a></li>
+        <li class="nav-item"><a class="nav-link drawer-link" href="#consejos">Reducir y reutilizar</a></li>
+        <li class="nav-item"><a class="nav-link drawer-link" href="#mitos">Dudas y mitos comunes</a></li>
+        <li class="nav-item"><a class="nav-link drawer-link" href="#proyecto">Sobre el proyecto</a></li>
+      </ul>
+      <div class="mt-4 pt-3 border-top border-light border-opacity-25 d-grid gap-2">
+        <a class="btn btn-mint drawer-link" href="#buscador">Buscar un residuo</a>
+        <a class="btn btn-ghost drawer-link" href="#reto">Hacer el reto</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Símbolos SVG reutilizables -->
+  <svg class="d-none" aria-hidden="true">
+    <defs>
+      <symbol id="binBody" viewBox="0 0 150 210">
+        <path d="M14 46h122l-12 152a10 10 0 0 1-10 9H36a10 10 0 0 1-10-9z" fill="currentColor" stroke="#0f2a1d" stroke-width="3"/>
+        <path d="M46 70v112M75 70v112M104 70v112" stroke="#0f2a1d" stroke-opacity=".16" stroke-width="6" stroke-linecap="round"/>
+        <path d="M24 46h102v8H24z" fill="#000" opacity=".12"/>
+      </symbol>
+      <symbol id="binLid" viewBox="0 0 150 40">
+        <rect x="4" y="12" width="142" height="22" rx="8" fill="currentColor" stroke="#0f2a1d" stroke-width="3"/>
+        <rect x="58" y="2" width="34" height="14" rx="5" fill="currentColor" stroke="#0f2a1d" stroke-width="3"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main id="contenido-principal">
+    <!-- 1. HERO -->
+    <header class="hero band" id="inicio">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <span class="tag">Proyecto ambiental · Ingeniería de Sistemas · Aguachica, Cesar</span>
+            <h1 class="hero-title">Aprender a separar hoy, <span>para cuidar el entorno mañana.</span></h1>
+            <p class="hero-lead">EcoPunto es una plataforma web de educación y clasificación de residuos: busca un residuo, mira videos guía, descubre en qué caneca va y pon a prueba lo que aprendiste.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-mint btn-lg" href="#buscador">Buscar un residuo</a>
+              <a class="btn btn-ghost btn-lg" href="#multimedia">Ver videoteca</a>
+            </div>
+            <div class="hero-metrics" aria-label="Resumen de la plataforma">
+              <div class="metric-pill">
+                <strong class="metric-val" data-count="3">3</strong>
+                <span>Colores oficiales</span>
+              </div>
+              <div class="metric-pill">
+                <strong class="metric-val" data-count="53">53</strong>
+                <span>Residuos en la guía</span>
+              </div>
+              <div class="metric-pill">
+                <strong class="metric-val" data-count="5">5</strong>
+                <span>Videos educativos</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-stage">
+              <div class="hero-stage-head">
+                <span class="stage-label">Estación interactiva · Toca una caneca</span>
+                <button id="heroMotionToggle" type="button" class="btn btn-stage-ctrl" aria-pressed="false">
+                  <span id="heroMotionText">Pausar escena</span>
+                </button>
+              </div>
+
+              <svg id="heroScene" class="scene" viewBox="0 0 790 430" role="img" aria-label="Cuatro canecas interactivas, blanca, verde, negra y roja, recibiendo una botella, una manzana, una servilleta y una jeringa">
+                <defs>
+                  <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#000000" stop-opacity=".18"/>
+                    <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <ellipse cx="395" cy="404" rx="370" ry="20" fill="url(#floorShadow)"/>
+                <circle class="hero-orb" cx="680" cy="72" r="46" fill="var(--leaf)" opacity=".08"/>
+                <circle class="hero-orb" cx="104" cy="94" r="22" fill="var(--leaf)" opacity=".06"/>
+
+                <!-- Caneca Blanca -->
+                <g class="hero-bin" data-bin="blanco" role="button" tabindex="0" aria-label="Explorar caneca blanca: Aprovechables" color="#ffffff">
+                  <use href="#binBody" x="40" y="192" width="150" height="210"/>
+                  <use class="lid" href="#binLid" x="40" y="204" width="150" height="40"/>
+                  <circle cx="115" cy="282" r="20" fill="#171a18" opacity=".06"/>
+                  <path d="M115 268l9 15h-18zM103 287l-6 10h12M127 287l6 10h-12" stroke="#171a18" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                  <text x="115" y="338" font-family="Outfit,sans-serif" font-weight="800" font-size="19" text-anchor="middle" fill="#171a18">BLANCA</text>
+                  <text x="115" y="357" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="12" text-anchor="middle" fill="#5f6661">Aprovechables</text>
+                </g>
+
+                <!-- Caneca Verde -->
+                <g class="hero-bin" data-bin="verde" role="button" tabindex="0" aria-label="Explorar caneca verde: Orgánicos aprovechables" color="#2d6a4f">
+                  <use href="#binBody" x="225" y="192" width="150" height="210"/>
+                  <use class="lid" href="#binLid" x="225" y="204" width="150" height="40"/>
+                  <circle cx="300" cy="282" r="20" fill="#ffffff" opacity=".15"/>
+                  <path d="M300 267c-7 6-10 11-10 16a10 10 0 0 0 20 0c0-5-3-10-10-16z" fill="#cde0d4"/>
+                  <path d="M300 293v-14" stroke="#171a18" stroke-width="2.2" stroke-linecap="round"/>
+                  <text x="300" y="338" font-family="Outfit,sans-serif" font-weight="800" font-size="19" text-anchor="middle" fill="#ffffff">VERDE</text>
+                  <text x="300" y="357" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="12" text-anchor="middle" fill="#e0ede5">Orgánicos</text>
+                </g>
+
+                <!-- Caneca Negra -->
+                <g class="hero-bin" data-bin="negro" role="button" tabindex="0" aria-label="Explorar caneca negra: No aprovechables" color="#2e3330">
+                  <use href="#binBody" x="410" y="192" width="150" height="210"/>
+                  <use class="lid" href="#binLid" x="410" y="204" width="150" height="40"/>
+                  <circle cx="485" cy="282" r="20" fill="#ffffff" opacity=".1"/>
+                  <path d="M477 274l16 16M493 274l-16 16" stroke="#d5e2d8" stroke-width="3" stroke-linecap="round"/>
+                  <text x="485" y="338" font-family="Outfit,sans-serif" font-weight="800" font-size="19" text-anchor="middle" fill="#ffffff">NEGRA</text>
+                  <text x="485" y="357" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="12" text-anchor="middle" fill="#b7c6bc">No aprovechables</text>
+                </g>
+
+                <!-- Caneca Roja -->
+                <g class="hero-bin" data-bin="rojo" role="button" tabindex="0" aria-label="Explorar caneca roja: Peligrosos y riesgo biológico" color="#c62828">
+                  <use href="#binBody" x="595" y="192" width="150" height="210"/>
+                  <use class="lid" href="#binLid" x="595" y="204" width="150" height="40"/>
+                  <circle cx="670" cy="282" r="20" fill="#ffffff" opacity=".15"/>
+                  <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"><circle cx="670" cy="276" r="5"/><circle cx="662" cy="289" r="5"/><circle cx="678" cy="289" r="5"/></g>
+                  <text x="670" y="338" font-family="Outfit,sans-serif" font-weight="800" font-size="19" text-anchor="middle" fill="#ffffff">ROJA</text>
+                  <text x="670" y="357" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="12" text-anchor="middle" fill="#ffd9d9">Peligrosos</text>
+                </g>
+
+                <!-- Residuos cayendo -->
+                <g transform="translate(115 34)">
+                  <g class="drop" data-drop="blanco">
+                    <rect x="-13" y="0" width="26" height="62" rx="9" fill="#7cc4ef" stroke="#0f2a1d" stroke-width="2.5"/>
+                    <rect x="-13" y="22" width="26" height="16" fill="#ffffff" opacity=".55"/>
+                    <rect x="-7" y="-12" width="14" height="14" rx="3" fill="#2f6fa8" stroke="#0f2a1d" stroke-width="2"/>
+                  </g>
+                </g>
+                <g transform="translate(300 34)">
+                  <g class="drop" data-drop="verde">
+                    <circle cx="0" cy="26" r="24" fill="#e2483d" stroke="#0f2a1d" stroke-width="2.5"/>
+                    <path d="M0 4c2-8 8-12 14-12" stroke="#5b3a1e" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    <path d="M2 2c6-5 12-4 15 1-5 4-11 4-15-1z" fill="#acda96"/>
+                    <ellipse cx="-8" cy="16" rx="6" ry="9" fill="#fff" opacity=".35"/>
+                  </g>
+                </g>
+                <g transform="translate(485 34)">
+                  <g class="drop" data-drop="negro">
+                    <path d="M-24 6l22-8 26 10-6 30-24 8-22-14z" fill="#e9e2d0" stroke="#0f2a1d" stroke-width="2.5"/>
+                    <path d="M-12 14l18 6M-6 30l14-4" stroke="#b9ad8f" stroke-width="2.5" stroke-linecap="round"/>
+                  </g>
+                </g>
+                <g transform="translate(670 30)">
+                  <g class="drop" data-drop="rojo">
+                    <rect x="-14" y="-16" width="28" height="5" rx="2" fill="#9fb3a8" stroke="#0f2a1d" stroke-width="2"/>
+                    <rect x="-3" y="-12" width="6" height="16" fill="#9fb3a8"/>
+                    <rect x="-10" y="4" width="20" height="54" rx="4" fill="#e6f3fb" stroke="#0f2a1d" stroke-width="2.5"/>
+                    <rect x="-7" y="30" width="14" height="25" fill="#e57373"/>
+                    <path d="M-10 18h7M-10 30h7M-10 42h7" stroke="#0f2a1d" stroke-width="1.5"/>
+                    <path d="M0 58v26" stroke="#0f2a1d" stroke-width="2.5" stroke-linecap="round"/>
+                  </g>
+                </g>
+              </svg>
+
+              <div class="hero-caption" id="heroCaption" aria-live="polite">
+                <div>
+                  <strong id="heroCapTitle">Cuatro canecas, cero confusión</strong>
+                  <p id="heroCapDesc" class="mb-0">Haz clic en cualquier caneca para ver ejemplos reales de qué depositar en ella.</p>
+                </div>
+                <button id="heroCapAction" type="button" class="btn btn-mint btn-sm text-nowrap d-none">Ver en buscador</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. CARRUSEL EDITORIAL CON FOTOGRAFÍAS REALES: ¿POR QUÉ SEPARAR? -->
+    <section class="why band" id="porque">
+      <div class="wrap">
+        <div class="section-head text-center mx-auto rv">
+          <span class="eyebrow eyebrow-dark">Conciencia ambiental</span>
+          <h2>Reciclar sí hace la diferencia</h2>
+          <p class="lead2 mx-auto">Separar correctamente los residuos es un hábito sencillo que ayuda a reducir el impacto ambiental.</p>
+        </div>
+
+        <div class="why-shell rv">
+          <div class="why-topbar">
+            <div class="why-counter" aria-live="polite">
+              <span id="whyCurrent">01</span> / <span class="opacity-75">04</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <button id="whyPlayToggle" type="button" class="btn btn-why-ctrl" aria-pressed="false">
+                <span id="whyPlayLabel">Pausar</span>
+              </button>
+              <button class="btn btn-why-nav" type="button" data-bs-target="#carWhy" data-bs-slide="prev" aria-label="Diapositiva anterior">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="btn btn-why-nav" type="button" data-bs-target="#carWhy" data-bs-slide="next" aria-label="Diapositiva siguiente">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="carWhy" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6500">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="why-slide">
+                  <figure class="why-photo mb-0">
+                    <img src="assets/img/bins-sorting.jpg" alt="Contenedores de separación de residuos por categorías" loading="eager">
+                    <figcaption>Puntos de separación por corriente</figcaption>
+                  </figure>
+                  <div class="why-copy">
+                    <span class="why-badge">Impacto directo</span>
+                    <h3>Reduce la contaminación</h3>
+                    <p>Evita que materiales aprovechables terminen mezclados con la basura y contaminen otros residuos.</p>
+                    <div class="why-stat">Un envase sucio puede dañar todo un lote de papel o cartón reciclable.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="why-slide">
+                  <figure class="why-photo mb-0">
+                    <img src="assets/img/plastic-bottles.jpg" alt="Botellas plásticas limpias listas para ser aprovechadas" loading="lazy">
+                    <figcaption>Envases plásticos recuperables</figcaption>
+                  </figure>
+                  <div class="why-copy">
+                    <span class="why-badge">Economía circular</span>
+                    <h3>Aprovecha recursos</h3>
+                    <p>Permite recuperar materiales como papel, cartón, vidrio, plástico y metales para darles otro uso.</p>
+                    <div class="why-stat">Separar facilita el trabajo de los recicladores de oficio y asociaciones locales.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="why-slide">
+                  <figure class="why-photo mb-0">
+                    <img src="assets/img/recycling-categories.jpg" alt="Estación educativa con señalización clara de residuos" loading="lazy">
+                    <figcaption>Hábitos diarios en comunidad</figcaption>
+                  </figure>
+                  <div class="why-copy">
+                    <span class="why-badge">Cultura ciudadana</span>
+                    <h3>Promueve buenos hábitos</h3>
+                    <p>Fomenta la responsabilidad ambiental en hogares, colegios y comunidades.</p>
+                    <div class="why-stat">Cuando una familia adopta las tres canecas, el hábito se multiplica en el barrio.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="why-slide">
+                  <figure class="why-photo mb-0">
+                    <img src="assets/img/aguachica.jpg" alt="Vista panorámica de Aguachica, Cesar" loading="lazy">
+                    <figcaption>Aguachica, Cesar</figcaption>
+                  </figure>
+                  <div class="why-copy">
+                    <span class="why-badge">Compromiso Aguachica</span>
+                    <h3>Cuida nuestro territorio</h3>
+                    <p>Menos residuos mal dispuestos significan calles más limpias, alcantarillas sin taponamientos y entornos sanos en Aguachica.</p>
+                    <div class="why-stat">Pequeñas acciones diarias protegen los parques, los barrios y la salud comunitaria.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-indicators why-dots">
+              <button type="button" data-bs-target="#carWhy" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1: Reduce la contaminación"></button>
+              <button type="button" data-bs-target="#carWhy" data-bs-slide-to="1" aria-label="Slide 2: Aprovecha recursos"></button>
+              <button type="button" data-bs-target="#carWhy" data-bs-slide-to="2" aria-label="Slide 3: Promueve buenos hábitos"></button>
+              <button type="button" data-bs-target="#carWhy" data-bs-slide-to="3" aria-label="Slide 4: Cuida nuestro territorio"></button>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="quote rv">
+          “Reciclar no empieza en una planta: empieza cuando decidimos separar los residuos en casa.”
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 3. SEPARAR EN LA FUENTE -->
+    <section class="band" id="separar">
+      <div class="wrap">
+        <div class="section-head rv">
+          <span class="eyebrow">Método en 3 pasos</span>
+          <h2>Primero: separar en la fuente</h2>
+          <p class="lead2">Consiste en clasificar los residuos desde el lugar donde se generan, antes de entregarlos para su recolección.</p>
+        </div>
+
+        <div class="steps-wrap">
+          <svg class="steps-connector d-none d-md-block" viewBox="0 0 900 40" preserveAspectRatio="none" aria-hidden="true">
+            <path id="stepPath" d="M120 20 H780" stroke="var(--leaf)" stroke-width="3" stroke-dasharray="8 8" fill="none"/>
+          </svg>
+          <div class="row g-4 position-relative">
+            <div class="col-md-4">
+              <article class="step-card rv h-100">
+                <div class="step-num">1</div>
+                <h3>Identificar</h3>
+                <p>Reconocer qué tipo de residuo tenemos: aprovechable, orgánico, no aprovechable o especial.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="step-card rv h-100">
+                <div class="step-num">2</div>
+                <h3>Separar</h3>
+                <p>Depositarlo en el recipiente correspondiente sin mezclarlo con líquidos o restos de comida.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="step-card rv h-100">
+                <div class="step-num">3</div>
+                <h3>Entregar</h3>
+                <p>Disponerlo correctamente en los horarios de recolección o puntos posconsumo autorizados.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-banner rv mt-4">
+          <div class="note-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="11" fill="var(--leaf)"/>
+              <path d="M12 6v8M12 17.5v.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="flex-grow-1">
+            <strong>Importante:</strong> los residuos deben estar vacíos y, cuando corresponda, limpios y secos.
+          </div>
+          <div class="note-pills">
+            <span>Vacío</span>
+            <span>Limpio</span>
+            <span>Seco</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CÓDIGO DE COLORES CON FOTOGRAFÍAS REALES -->
+    <section class="colors band" id="colores">
+      <div class="wrap">
+        <div class="section-head rv">
+          <span class="eyebrow">Normativa nacional</span>
+          <h2>¿Cómo se clasifican los residuos?</h2>
+          <p class="lead2">La Resolución 2184 de 2019 establece tres colores para la separación de residuos en Colombia. Les sumamos el rojo, que se usa para los residuos peligrosos y de riesgo biológico como jeringas y agujas.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-md-6 col-xl-3">
+            <article class="bcard b-white rv h-100" id="bin-blanco">
+              <div class="bcard-media">
+                <img src="assets/img/glass-plastic.jpg" alt="Botellas de vidrio y plástico limpio listas para reciclar" loading="lazy">
+              </div>
+              <div class="bcard-body">
+                <div class="bcard-top">
+                  <span class="chip">BLANCO</span>
+                  <span class="bcard-code">Aprovechables</span>
+                </div>
+                <h3>Plástico, vidrio, papel, cartón y metales</h3>
+                <div class="bcard-lists">
+                  <div class="yes-box">
+                    <strong>Sí va aquí</strong>
+                    <ul>
+                      <li>Botellas y envases limpios</li>
+                      <li>Cajas y periódico secos</li>
+                      <li>Latas de bebidas y atún</li>
+                    </ul>
+                  </div>
+                  <div class="no-box">
+                    <strong>No va aquí</strong>
+                    <span>Cajas con grasa, papel higiénico o envases con líquido.</span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-bcard mt-auto" data-open-bin="blanco">Ver guía y ejemplos</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3">
+            <article class="bcard b-green rv h-100" id="bin-verde">
+              <div class="bcard-media">
+                <img src="assets/img/compost-garden.jpg" alt="Compostaje y tierra fértil obtenida de residuos orgánicos" loading="lazy">
+              </div>
+              <div class="bcard-body">
+                <div class="bcard-top">
+                  <span class="chip">VERDE</span>
+                  <span class="bcard-code">Orgánicos aprovechables</span>
+                </div>
+                <h3>Restos de comida y residuos de jardín</h3>
+                <div class="bcard-lists">
+                  <div class="yes-box">
+                    <strong>Sí va aquí</strong>
+                    <ul>
+                      <li>Cáscaras de frutas y verduras</li>
+                      <li>Borra de café y cáscara de huevo</li>
+                      <li>Hojas secas y pasto cortado</li>
+                    </ul>
+                  </div>
+                  <div class="no-box">
+                    <strong>No va aquí</strong>
+                    <span>Bolsas plásticas, empaques de mecato ni aceite usado.</span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-bcard mt-auto" data-open-bin="verde">Ver guía y ejemplos</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3">
+            <article class="bcard b-black rv h-100" id="bin-negro">
+              <div class="bcard-media">
+                <img src="assets/img/bins-sorting.jpg" alt="Contenedores diferenciados para residuos no aprovechables y ordinarios" loading="lazy">
+              </div>
+              <div class="bcard-body">
+                <div class="bcard-top">
+                  <span class="chip">NEGRO</span>
+                  <span class="bcard-code">No aprovechables</span>
+                </div>
+                <h3>Papel higiénico usado, servilletas contaminadas y similares</h3>
+                <div class="bcard-lists">
+                  <div class="yes-box">
+                    <strong>Sí va aquí</strong>
+                    <ul>
+                      <li>Servilletas sucias y papel higiénico</li>
+                      <li>Pañales y toallas higiénicas</li>
+                      <li>Empaques metalizados y con grasa</li>
+                    </ul>
+                  </div>
+                  <div class="no-box">
+                    <strong>No va aquí</strong>
+                    <span>Pilas, medicamentos vencidos ni aparatos electrónicos.</span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-bcard mt-auto" data-open-bin="negro">Ver guía y ejemplos</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="bcard b-red rv h-100" id="bin-rojo">
+              <div class="bcard-media bcard-media-svg">
+                <svg viewBox="0 0 320 180" role="img" aria-label="Guardián rojo para jeringas y agujas">
+                  <rect width="320" height="180" fill="#fdecec"/>
+                  <ellipse cx="160" cy="164" rx="90" ry="9" fill="#000" opacity=".08"/>
+                  <path d="M112 62h96l-8 98a6 6 0 0 1-6 5h-68a6 6 0 0 1-6-5z" fill="#c62828" stroke="#5c1111" stroke-width="3"/>
+                  <rect x="104" y="44" width="112" height="22" rx="6" fill="#e04848" stroke="#5c1111" stroke-width="3"/>
+                  <rect x="146" y="38" width="28" height="10" rx="3" fill="#5c1111"/>
+                  <rect x="124" y="92" width="72" height="44" rx="6" fill="#fff"/>
+                  <g fill="none" stroke="#c62828" stroke-width="3" stroke-linecap="round"><circle cx="160" cy="106" r="7"/><circle cx="150" cy="122" r="7"/><circle cx="170" cy="122" r="7"/></g>
+                  <g transform="translate(236 40) rotate(28)"><rect x="-8" y="0" width="16" height="44" rx="3" fill="#e6f3fb" stroke="#0f2a1d" stroke-width="2.5"/><rect x="-5" y="22" width="10" height="20" fill="#e57373"/><rect x="-11" y="-6" width="22" height="5" rx="2" fill="#9fb3a8"/><path d="M0 44v22" stroke="#0f2a1d" stroke-width="2.5" stroke-linecap="round"/></g>
+                </svg>
+              </div>
+              <div class="bcard-body">
+                <div class="bcard-top">
+                  <span class="chip">ROJO</span>
+                  <span class="bcard-code">Peligrosos y riesgo biológico</span>
+                </div>
+                <h3>Jeringas, agujas, lancetas y residuos tóxicos</h3>
+                <div class="bcard-lists">
+                  <div class="yes-box">
+                    <strong>Sí va aquí</strong>
+                    <ul>
+                      <li>Agujas y jeringas dentro de un guardián</li>
+                      <li>Lancetas de glucómetro</li>
+                      <li>Gasas con sangre y envases de venenos</li>
+                    </ul>
+                  </div>
+                  <div class="no-box">
+                    <strong>No va aquí</strong>
+                    <span>Agujas sueltas en la basura común ni residuos reciclables.</span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-bcard mt-auto" data-open-bin="rojo">Ver guía y ejemplos</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="special-card rv mt-4">
+          <img class="special-thumb" src="assets/img/ewaste-point.jpg" alt="Punto de recolección especial para pilas y residuos electrónicos" loading="lazy">
+          <div class="flex-grow-1">
+            <span class="special-badge">POSCONSUMO</span>
+            <h3 class="mt-2 mb-1">Recolección especial</h3>
+            <p class="mb-0">Pilas, medicamentos vencidos, bombillos, aceite de cocina usado y aparatos electrónicos requieren recolección especial; no van en estas canecas.</p>
+          </div>
+          <button type="button" class="btn btn-special text-nowrap" data-open-bin="especial">Ver puntos y cuidados</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. VIDEOTECA EDUCATIVA Y GALERÍA EN CARRUSEL -->
+    <section class="multimedia band" id="multimedia">
+      <div class="wrap">
+        <div class="section-head rv">
+          <span class="eyebrow">Recursos audiovisuales</span>
+          <h2>Videoteca y galería ambiental</h2>
+          <p class="lead2">Aprende con videos explicativos sobre el código de colores en Colombia y explora fotografías reales de separación, compostaje y posconsumo.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-8 rv">
+            <div class="video-panel h-100">
+              <div class="ratio ratio-16x9 video-stage" id="videoStage"></div>
+              <div class="video-meta">
+                <div>
+                  <span class="video-source" id="videoSource">CODECHOCÓ · Colombia</span>
+                  <h3 class="mb-1" id="videoTitle">Código de colores para reciclar en el País</h3>
+                  <p class="mb-0" id="videoDesc">Explicación oficial y clara sobre las tres bolsas (blanca, verde y negra) según la Resolución 2184 de 2019.</p>
+                </div>
+                <a id="videoExternalLink" class="btn btn-outline-eco btn-sm text-nowrap" href="https://www.youtube.com/watch?v=BGg007R6jGo" target="_blank" rel="noopener noreferrer">Abrir fuente</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 rv">
+            <div class="playlist-box h-100">
+              <div class="playlist-head">
+                <h3 class="mb-0">Lista de videos (5)</h3>
+                <span>Elige un tema</span>
+              </div>
+              <div class="video-list" id="videoList" role="list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Galería Fotográfica en Carrusel Bootstrap -->
+        <div class="gallery-wrap mt-5 rv">
+          <div class="gallery-head">
+            <div>
+              <span class="eyebrow mb-2">Galería fotográfica</span>
+              <h3 class="mb-0">Del entorno local a la economía circular</h3>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-eco btn-sm" type="button" data-bs-target="#carGallery" data-bs-slide="prev" aria-label="Foto anterior">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="btn btn-outline-eco btn-sm" type="button" data-bs-target="#carGallery" data-bs-slide="next" aria-label="Foto siguiente">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="carGallery" class="carousel slide mt-3" data-bs-ride="false">
+            <div class="carousel-inner" id="galleryInner"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BUSCADOR INTELIGENTE -->
+    <section class="band" id="buscador">
+      <div class="wrap">
+        <div class="section-head rv">
+          <span class="eyebrow">Herramienta práctica</span>
+          <h2>Busca un residuo</h2>
+          <p class="lead2">Escribe lo que vas a botar o filtra por color y EcoPunto te dice en qué caneca depositarlo.</p>
+        </div>
+
+        <div class="row g-4 mt-2 align-items-start">
+          <div class="col-lg-7">
+            <div class="sbox rv">
+              <label for="q" class="form-label fw-bold">¿Qué residuo tienes?</label>
+              <div class="search-input-wrap">
+                <svg class="search-ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+                </svg>
+                <input id="q" class="form-control" type="search" placeholder="Ej.: botella, cáscara de banano, aceite, pila…" autocomplete="off">
+                <button id="clearSearch" type="button" class="btn-clear d-none" aria-label="Limpiar búsqueda">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                  </svg>
+                </button>
+              </div>
+
+              <ul class="nav nav-pills filter-pills mt-3" id="catFilters" role="tablist" aria-label="Filtrar por categoría">
+                <li class="nav-item" role="presentation"><button class="nav-link active" type="button" data-cat="all">Todos</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" type="button" data-cat="blanco"><span class="pill-dot" style="background:#ffffff"></span>Blanca</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" type="button" data-cat="verde"><span class="pill-dot" style="background:#2b8a4b"></span>Verde</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" type="button" data-cat="negro"><span class="pill-dot" style="background:#232725"></span>Negra</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" type="button" data-cat="rojo"><span class="pill-dot" style="background:#c62828"></span>Roja</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" type="button" data-cat="especial"><span class="pill-dot" style="background:#d98a16"></span>Especial</button></li>
+              </ul>
+
+              <div class="quick-bar">
+                <span class="quick-label">Búsquedas rápidas:</span>
+                <div class="quick" id="quick"></div>
+              </div>
+
+              <div class="res-meta">
+                <span id="resCount">53 residuos</span>
+                <span class="d-none d-sm-inline">Usa flechas y Enter para navegar</span>
+              </div>
+
+              <ul class="res" id="res" aria-live="polite"></ul>
+
+              <div id="emptyHelper" class="empty-helper d-none" aria-live="polite">
+                <strong>No encontramos “<span id="emptyTerm"></span>” en la lista.</strong>
+                <p class="mb-2">Responde rápido para saber dónde va:</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="button" class="btn btn-sm btn-outline-success helper-btn" data-helper="verde">¿Es resto de comida o jardín?</button>
+                  <button type="button" class="btn btn-sm btn-outline-warning helper-btn" data-helper="especial">¿Es pila, bombillo o medicina?</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary helper-btn" data-helper="blanco">¿Está limpio, seco y reciclable?</button>
+                  <button type="button" class="btn btn-sm btn-outline-dark helper-btn" data-helper="negro">¿Tiene grasa o suciedad?</button>
+                  <button type="button" class="btn btn-sm btn-outline-danger helper-btn" data-helper="rojo">¿Es jeringa, aguja o tóxico?</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <aside class="answer rv" id="ans" aria-live="polite">
+              <div class="answer-top">
+                <svg class="mini" id="miniBin" viewBox="0 0 150 210" aria-hidden="true">
+                  <use id="miniBinUse" href="#binBody" color="#acda96" width="150" height="210"/>
+                </svg>
+                <div>
+                  <span class="ans-cat" id="ansCat">Aprovechables</span>
+                  <div class="big" id="ansT">Caneca blanca</div>
+                </div>
+              </div>
+              <div class="ans-item-name" id="ansItem">Botella de plástico</div>
+              <div class="prep-tags" id="ansPrep"></div>
+              <p class="m-0 ans-desc" id="ansD">Vacíala y aplástala para que ocupe menos espacio.</p>
+              <div class="ans-actions">
+                <button id="copyAdvice" type="button" class="btn btn-mint btn-sm">Copiar consejo</button>
+                <button id="ansModalBtn" type="button" class="btn btn-ghost btn-sm">Ver detalles de esta caneca</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RETO ECOPUNTO (CARRUSEL BOOTSTRAP) -->
+    <section class="quiz band" id="reto">
+      <div class="wrap text-center">
+        <div class="section-head mx-auto rv">
+          <span class="eyebrow eyebrow-dark">Aprendizaje activo</span>
+          <h2>Reto EcoPunto: ¿en qué caneca va?</h2>
+          <p class="lead2 mx-auto">Responde ocho preguntas y comprueba lo que aprendiste.</p>
+        </div>
+
+        <div class="qcard rv">
+          <div class="quiz-toolbar">
+            <div class="btn-group btn-group-sm" role="group" aria-label="Modo del reto">
+              <button type="button" class="btn btn-quiz-mode active" data-quiz-mode="classic">Clásico (8)</button>
+              <button type="button" class="btn btn-quiz-mode" data-quiz-mode="random">Aleatorio (8)</button>
+            </div>
+            <div class="quiz-streak" id="quizStreak" aria-live="polite">Racha: 0</div>
+          </div>
+
+          <div class="bar" aria-hidden="true"><i id="qbar"></i></div>
+
+          <div class="quiz-stage position-relative">
+            <svg class="confetti-layer" id="quizConfetti" viewBox="0 0 400 220" aria-hidden="true"></svg>
+            <div id="carQuiz" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+              <div class="carousel-inner" id="qinner"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. REDUCIR Y REUTILIZAR (CARRUSEL NATIVO) -->
+    <section class="band" id="consejos">
+      <div class="wrap">
+        <div class="tips-head">
+          <div>
+            <span class="eyebrow">Consumo responsable</span>
+            <h2 class="rv">Reducir y reutilizar</h2>
+            <p class="lead2 m-0 rv">Separar es el primer paso; generar menos residuos es el siguiente.</p>
+          </div>
+          <div class="arrows">
+            <button id="tPrev" type="button" aria-label="Consejo anterior">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button id="tNext" type="button" aria-label="Consejo siguiente">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="track" id="track" tabindex="0" aria-label="Carrusel de consejos para reducir y reutilizar"></div>
+        <div class="tips-dots" id="tipsDots" aria-label="Indicadores del carrusel de consejos"></div>
+      </div>
+    </section>
+
+    <!-- 9. DUDAS Y MITOS COMUNES (BOOTSTRAP ACCORDION) -->
+    <section class="faq-band band" id="mitos">
+      <div class="wrap">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-5 rv">
+            <span class="eyebrow">Preguntas frecuentes</span>
+            <h2>Dudas comunes al separar</h2>
+            <p class="lead2">Resolvemos los casos que más confusión generan en casa y en los colegios.</p>
+            <div class="faq-tip">
+              <strong>Regla rápida:</strong> Si un material reciclable está untado de comida o grasa que no sale fácil, pasa a la caneca negra para no dañar otros materiales limpios.
+            </div>
+          </div>
+          <div class="col-lg-7 rv">
+            <div class="accordion accordion-eco" id="faqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                    ¿La caja de pizza va en la caneca blanca o en la negra?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Depende de su estado: la tapa limpia y seca puede ir en la <strong>caneca blanca</strong>; la base manchada con grasa y queso debe ir en la <strong>caneca negra</strong>, porque el aceite impide reciclar el cartón.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    ¿Dónde van las bolsas metalizadas de papas y mecato?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Van en la <strong>caneca negra</strong>. Al estar hechas de capas combinadas de plástico y aluminio con restos de sal o grasa, no son aprovechables en la ruta convencional.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    ¿Tengo que lavar con jabón cada envase plástico o lata?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    No necesitas gastar mucha agua ni jabón: basta con vaciarlos por completo y darles un enjuague rápido (incluso reutilizando el agua de lavar los platos) antes de dejarlos escurrir.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    ¿Qué hago con el aceite de cocina usado?
+                  </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Nunca lo viertas por el lavaplatos ni lo botes en las canecas. Déjalo enfriar, guárdalo en una botella plástica bien tapada y llévalo a un punto de <strong>recolección especial</strong>.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                    ¿Las tapas plásticas se dejan puestas en la botella o aparte?
+                  </button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Ambas van en la <strong>caneca blanca</strong>. Puedes aplastar la botella vacía y enroscar la tapa para ahorrar espacio, o juntar las tapas para campañas sociales y tapitas solidarias.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. SOBRE EL PROYECTO + IDENTIDAD DE MARCA -->
+    <section class="proj band" id="proyecto">
+      <div class="wrap">
+        <div class="row g-4 align-items-end">
+          <div class="col-lg-8 rv">
+            <span class="eyebrow">Propósito académico y comunitario</span>
+            <h2>¿Qué es EcoPunto?</h2>
+            <p class="lead2">Una página web educativa que facilita aprender a identificar, separar y disponer correctamente los residuos. Información clara y práctica para que cualquier persona pueda comenzar a separar sus residuos desde casa.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end rv">
+            <button id="printGuide" type="button" class="btn btn-outline-eco">Imprimir guía rápida</button>
+          </div>
+        </div>
+
+        <ul class="feat rv">
+          <li>Buscar un residuo y conocer en qué categoría depositarlo.</li>
+          <li>Consultar una guía con ejemplos reales de cada color y videoteca educativa.</li>
+          <li>Aprender consejos prácticos para reducir y reutilizar en casa.</li>
+          <li>Responder preguntas interactivas para comprobar lo aprendido.</li>
+        </ul>
+
+        <!-- Identidad visual (Logo diseñado + contexto Aguachica) -->
+        <div class="row g-4 mt-4 align-items-stretch">
+          <div class="col-lg-7 rv">
+            <div class="brand-showcase h-100">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3">
+                <div>
+                  <span class="pcard-tag mb-1">Identidad visual diseñada</span>
+                  <h3 class="mb-0">Logo oficial EcoPunto · Aguachica</h3>
+                </div>
+                <div class="brand-swatches" aria-label="Paleta del logo">
+                  <span title="Grafito mate" style="background:#171a18"></span>
+                  <span title="Verde pino" style="background:#245c43"></span>
+                  <span title="Salvia pálida" style="background:#cde0d4"></span>
+                  <span title="Alabastro" style="background:#fafaf8"></span>
+                </div>
+              </div>
+              <div class="brand-variants">
+                <div class="brand-box brand-box-dark">
+                  <img src="assets/img/logo-ecopunto.svg" alt="Logotipo EcoPunto versión fondo oscuro" width="240" height="56">
+                </div>
+                <div class="brand-box brand-box-light">
+                  <img src="assets/img/logo-ecopunto-dark.svg" alt="Logotipo EcoPunto versión fondo claro" width="240" height="56">
+                </div>
+              </div>
+              <p class="mb-0 mt-3 small" style="color:var(--soft)">El isotipo une un pin de ubicación ("Punto") segmentado en los tres colores de la Resolución 2184 (blanco, verde y negro) rodeando una hoja central.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-5 rv">
+            <figure class="city-card h-100 mb-0">
+              <img src="assets/img/aguachica.jpg" alt="Panorámica urbana de Aguachica, Cesar" loading="lazy">
+              <figcaption>
+                <strong>Aguachica, Cesar</strong>
+                <span>Proyecto educativo de Ingeniería de Sistemas orientado a hogares y colegios locales.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <h3 class="mt-5 rv">¿Qué construimos?</h3>
+        <div class="row g-4 mt-1">
+          <div class="col-md-4">
+            <article class="pcard rv h-100">
+              <span class="pcard-tag">Experiencia UX</span>
+              <h3>Una web sencilla</h3>
+              <p>Diseño adaptable a computadores y celulares, con navegación clara, contraste accesible y modo claro/oscuro.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="pcard rv h-100">
+              <span class="pcard-tag">Arquitectura UI</span>
+              <h3>Herramientas</h3>
+              <p>HTML5, CSS3, Bootstrap 5.3, JavaScript y Anime.js para crear la interfaz, los carruseles, la videoteca y las microinteracciones.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="pcard rv h-100">
+              <span class="pcard-tag">Impacto social</span>
+              <h3>Resultado esperado</h3>
+              <p>Promover conocimientos y hábitos de separación de residuos en hogares, colegios y barrios de Aguachica.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="note-banner rv mt-4">
+          <div class="note-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="11" fill="var(--leaf)"/>
+              <path d="M12 6v8M12 17.5v.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>EcoPunto no reemplaza el servicio de aseo: busca educar y orientar para separar mejor los residuos.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-eco">
+    <div class="wrap">
+      <div class="row g-4 align-items-center justify-content-between">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-3 mb-2">
+            <img src="assets/img/logo-ecopunto.svg" alt="Logo EcoPunto Aguachica" width="190" height="44">
+          </div>
+          <p class="mb-0 small opacity-75">Separar bien es el primer paso · Educación ambiental y Resolución 2184 de 2019 · Aguachica, Cesar.</p>
+        </div>
+        <div class="col-md-6 d-flex flex-wrap gap-3 justify-content-md-end align-items-center">
+          <a href="#colores">Colores</a>
+          <a href="#multimedia">Videos</a>
+          <a href="#buscador">Buscador</a>
+          <a href="#reto">Reto</a>
+          <a href="#consejos">Consejos</a>
+          <a class="btn btn-ghost btn-sm d-inline-flex align-items-center gap-1" href="#inicio">
+            <span>Subir</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Modal de detalle por caneca -->
+  <div class="modal fade" id="binModal" tabindex="-1" aria-labelledby="binModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-eco">
+        <div class="modal-header border-0 pb-0">
+          <span class="modal-chip" id="binModalChip">BLANCO</span>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body pt-2">
+          <h3 class="mb-1" id="binModalTitle">Caneca blanca</h3>
+          <p class="text-secondary mb-3" id="binModalSubtitle">Aprovechables</p>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="modal-box modal-yes">
+                <strong>Sí debes depositar</strong>
+                <ul id="binModalYes" class="mb-0 mt-2"></ul>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="modal-box modal-no">
+                <strong>Evita depositar aquí</strong>
+                <ul id="binModalNo" class="mb-0 mt-2"></ul>
+              </div>
+            </div>
+          </div>
+          <div class="modal-tip mt-3" id="binModalTip"></div>
+        </div>
+        <div class="modal-footer border-0 pt-0">
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+          <button type="button" class="btn btn-mint btn-sm" id="binModalSearch">Ver residuos en el buscador</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap Modal Lightbox para Galería -->
+  <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-eco">
+        <div class="modal-header border-0 pb-2">
+          <h3 class="mb-0 fs-5" id="photoModalTitle">Fotografía</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <img id="photoModalImg" src="assets/img/aguachica.jpg" alt="" class="w-100 rounded-4 object-fit-cover" style="max-height: 68vh;">
+          <p id="photoModalCaption" class="mt-3 mb-0 small" style="color:var(--soft)"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="ecoToast" class="toast toast-eco align-items-center border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body" id="ecoToastBody">Listo.</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar notificación"></button>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="vendor/bootstrap.bundle.min.js"></script>
+  <script defer src="vendor/anime.min.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
